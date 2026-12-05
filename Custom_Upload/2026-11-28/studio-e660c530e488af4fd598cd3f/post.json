@@ -1,0 +1,36 @@
+{
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "appendProfileLinks": true,
+  "rightsConfirmed": true,
+  "instagram": {
+    "textOverride": null
+  },
+  "facebook": {
+    "textOverride": null
+  },
+  "title": "Ska vi åka pulka? Swedish Snow Words | Learn Swedish | SFI | SvenskaVardag",
+  "text": "Ska vi åka pulka? ❄️ Shall we go sledging? Snow words in Swedish, and a moose in a hurry.\n\n📝 en backe = a hill\nen pulka = a sledge\nåka pulka = to go sledging\nen snögubbe = a snowman\nDet går fort! = It's going fast!\n\nSledge or snowman: what do you do first on a snow day? Tell us in the comments.\n\n👉 Follow @svenskavardag for a little Swedish every day. Share this with a friend who is learning Swedish.",
+  "hashtags": [
+    "#LearnSwedish",
+    "#SwedishWords",
+    "#Vinter",
+    "#Pulka",
+    "#SvenskaVardag"
+  ],
+  "youtube": {
+    "visibility": "public",
+    "textOverride": null,
+    "audience": "general",
+    "category": "27",
+    "language": "en",
+    "tags": [
+      "learn Swedish",
+      "Swedish winter words",
+      "åka pulka",
+      "en pulka",
+      "Swedish for beginners",
+      "snögubbe"
+    ]
+  }
+}
